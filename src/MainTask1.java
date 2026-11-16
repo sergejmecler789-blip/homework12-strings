@@ -10,8 +10,8 @@ public class MainTask1 {
         System.out.println("Ф. И. О. сотрудника — " + fullName);
 
         // Задача 2
-        String upperFullName = fullName.toUpperCase();
-        System.out.println("Данные Ф. И. О. сотрудника для заполнения отчета — " + upperFullName);
+        fullName = fullName.toUpperCase();
+        System.out.println("Данные Ф. И. О. сотрудника для заполнения отчета — " + fullName);
 
         // Задача 3
         fullName = "Иванов Семён Семёнович";
